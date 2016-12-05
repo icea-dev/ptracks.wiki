@@ -13,6 +13,7 @@ A **navigational aid** (or navaids) is a type of marker with known coordinates w
       <cpoB>W:039:08:13.80</cpoB>
     </coord>
   </fixo>
+
   ...
 
 </fixos>
