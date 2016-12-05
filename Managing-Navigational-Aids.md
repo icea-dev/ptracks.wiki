@@ -5,25 +5,40 @@ A **navigational aid** (or navaids) is a type of marker with known coordinates w
 <!DOCTYPE fixos>
 <fixos VERSION="0001" CODE="1961" FORMAT="NEWTON">
 
-  <fixo nFix="ANDOR">
-    <descricao>ANDOR</descricao>
+  <fixo nFix="ABAE">
+    <descricao>ABAE</descricao>
     <coord>
-      <tipo>G</tipo>
-      <cpoA>2345.720S</cpoA>
-      <cpoB>04723.080W</cpoB>
+      <tipo>K</tipo>
+      <cpoA>S:14:15:54.00</cpoA>
+      <cpoB>W:039:08:13.80</cpoB>
     </coord>
   </fixo>
+  ...
+
 </fixos>
 ```
 
+For _Degrees Minutes Seconds_ format, use **type K**:
 
 ```
-<fixo nFix="ANISE">
-    <descricao>ANISE</descricao>
+<fixo nFix="ABASE">
+    <descricao>ABASE</descricao>
     <coord>
-        <tipo>G</tipo>
-        <cpoA>2436.130S</cpoA>
-        <cpoB>04637.520W</cpoB>
+        <tipo>K</tipo>
+        <cpoA>S:05:43:48.60</cpoA>
+        <cpoB>W:037:46:10.20</cpoB>
+    </coord>
+</fixo>
+```
+For _Degrees Lat Long_ format, use **type L**:
+
+```
+<fixo nFix="ABASE">
+    <descricao>ABASE</descricao>
+    <coord>
+        <tipo>L</tipo>
+        <cpoA>-5.7301667</cpoA>
+        <cpoB>-37.7695000</cpoB>
     </coord>
 </fixo>
 ```
